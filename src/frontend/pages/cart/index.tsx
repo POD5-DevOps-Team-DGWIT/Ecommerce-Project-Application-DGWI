@@ -22,7 +22,7 @@ const Cart: NextPage = () => {
       contextKeys={[...new Set(items.flatMap(({ product }) => product.categories))]}
     >
       <Head>
-        <title>DigitalWitch - Cart</title>
+        <title>POD5 STORE - Cart</title>
       </Head>
       <Layout>
         <S.Cart>
